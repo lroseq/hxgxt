@@ -1,2 +1,5 @@
-# haiguitang-download
-《汤局·海龟汤》Windows 版下载
+# 汤局 · 海龟汤
+
+Windows 版下载与更新清单（仅发布编译产物，源码不公开）。
+
+下载前往 Releases。
